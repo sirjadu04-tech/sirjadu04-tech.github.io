@@ -27,7 +27,7 @@
     h2{font-size:clamp(28px,4vw,40px);line-height:1.2;margin:0 0 12px}
     .muted{color:var(--muted)}
     .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}.app-card{display:block;transition:transform .2s,border-color .2s,box-shadow .2s}.app-card:hover,.app-card:focus-visible{transform:translateY(-5px);border-color:var(--accent);box-shadow:0 12px 30px rgba(0,0,0,.2);outline:none}
     .icon{width:44px;height:44px;border-radius:13px;background:rgba(100,224,194,.12);display:grid;place-items:center;color:var(--accent);font-size:21px;margin-bottom:18px}
     .card h3{margin:0 0 8px;font-size:20px}.card p{margin:0;color:var(--muted)}
     .app-tag{display:inline-block;margin-top:18px;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--accent);font-size:12px}
@@ -67,8 +67,8 @@
   <section id="apps"><div class="wrap">
     <div class="section-head"><div class="eyebrow">Our apps</div><h2>Products from Gond Tech Studio</h2><p class="muted">A look at the applications we are developing and maintaining.</p></div>
     <div class="grid">
-      <article class="card"><div class="icon">✧</div><h3>Promptify AI</h3><p>An image-to-text prompt assistant designed to help users describe visual references in detailed, useful language.</p><span class="app-tag">AI productivity</span></article>
-      <article class="card"><div class="icon">⚡</div><h3>Hookify AI</h3><p>A tool for creating engaging opening hooks for short-form video content across social platforms.</p><span class="app-tag">Creator tools</span></article>
+      <a class="card app-card" href="promptify-ai.html" aria-label="Explore Promptify AI"><div class="icon">✧</div><h3>Promptify AI</h3><p>An image-to-text prompt assistant designed to help users describe visual references in detailed, useful language.</p><span class="app-tag">AI productivity</span></a>
+      <a class="card app-card" href="hookify-ai.html" aria-label="Explore Hookify AI"><div class="icon">⚡</div><h3>Hookify AI</h3><p>A tool for creating engaging opening hooks for short-form video content across social platforms.</p><span class="app-tag">Creator tools</span></a>
       <article class="card"><div class="icon">＋</div><h3>More to come</h3><p>We continue exploring ideas for practical software and digital tools.</p><span class="app-tag">In development</span></article>
     </div>
   </div></section>
