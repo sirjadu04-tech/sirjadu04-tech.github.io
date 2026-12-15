@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#111827">
+
   <title>Account Deletion - Promptify AI</title>
 
   <style>
@@ -82,88 +83,117 @@
 </head>
 
 <body>
-  <main class="container">
 
-    <h1>Account Deletion</h1>
+<main class="container">
 
-    <p><strong>App:</strong> Promptify AI</p>
-    <p><strong>Developer:</strong> Gond Tech Studio</p>
+  <h1>Account Deletion</h1>
+
+  <p><strong>App:</strong> Promptify AI</p>
+  <p><strong>Developer:</strong> Gond Tech Studio</p>
+
+  <p>
+    We respect your privacy. Promptify AI users can request
+    deletion of their account and associated personal data.
+  </p>
+
+  <div class="highlight">
+
+    <h2>How to Delete Your Account</h2>
 
     <p>
-      We respect your privacy. Promptify AI users can
-      contact us to request deletion of their account
-      and associated personal data.
+      You can delete your account directly from the Promptify AI app:
     </p>
 
-    <div class="highlight">
-      <h2>How to Request Account Deletion</h2>
-
-      <p>
-        Send an email from the email address associated
-        with your Promptify AI account.
-      </p>
-
-      <p>
-        Email subject:
-        <strong>Promptify AI - Account Deletion Request</strong>
-      </p>
-
-      <a class="email"
-         href="mailto:rahul.gond@gondtechstudio.com?subject=Promptify%20AI%20-%20Account%20Deletion%20Request">
-        Request Account Deletion
-      </a>
-    </div>
-
-    <h2>Data Associated With Your Account</h2>
-
-    <p>Depending on the features you have used, your account may be associated with:</p>
-
-    <ul>
-      <li>Account information and email address.</li>
-      <li>Saved prompts and cloud generation history.</li>
-      <li>Firebase Firestore account records.</li>
-      <li>Optional image thumbnails stored through Cloudinary.</li>
-    </ul>
-
-    <h2>Uploaded Images and Generated Prompts</h2>
+    <ol>
+      <li>Open Promptify AI.</li>
+      <li>Go to Settings.</li>
+      <li>Open the Account section.</li>
+      <li>Select Delete Account.</li>
+      <li>Confirm your account password.</li>
+      <li>Confirm permanent deletion.</li>
+    </ol>
 
     <p>
-      Images selected for analysis are processed to
-      generate text prompts. If optional cloud thumbnail
-      backup is enabled, thumbnail copies may also be
-      associated with your account.
-    </p>
-
-    <h2>Deletion Request Processing</h2>
-
-    <p>
-      After receiving your request, we will verify
-      account ownership and review the associated data.
-      We will process the request and inform you about
-      its completion.
+      You can also contact us by email if you need assistance.
     </p>
 
     <p>
-      Certain information may need to be retained where
-      required by applicable law or legitimate security
-      requirements.
+      Email subject:
+      <strong>Promptify AI - Account Deletion Request</strong>
     </p>
 
-    <h2>Contact Us</h2>
+    <a class="email"
+       href="mailto:rahul.gond@gondtechstudio.com?subject=Promptify%20AI%20-%20Account%20Deletion%20Request">
+      Request Account Deletion
+    </a>
 
-    <p>
-      <strong>Gond Tech Studio</strong><br>
-      Email:
-      <a href="mailto:rahul.gond@gondtechstudio.com">
-        rahul.gond@gondtechstudio.com
-      </a>
-    </p>
+  </div>
 
-    <footer>
-      © 2026 Gond Tech Studio. All rights reserved.<br>
-      Promptify AI - Account Deletion
-    </footer>
+  <h2>Data That Will Be Deleted</h2>
 
-  </main>
+  <p>
+    When account deletion is successfully completed, the following
+    data will be deleted:
+  </p>
+
+  <ul>
+    <li>Your Firebase Authentication account.</li>
+    <li>Your cloud generation history and saved prompt records in Firebase Firestore.</li>
+    <li>Local generation history stored by the app on the device where deletion is performed.</li>
+    <li>App-managed cached image thumbnails on that device.</li>
+  </ul>
+
+  <h2>Uploaded Images and Generated Prompts</h2>
+
+  <p>
+    Images selected for analysis are processed to generate text prompts.
+    The original images in your device gallery are not deleted when
+    you delete your Promptify AI account.
+  </p>
+
+  <h2>Cloudinary Thumbnail Storage</h2>
+
+  <p>
+    If optional cloud thumbnail backup was enabled, thumbnail copies
+    may have been uploaded to Cloudinary.
+  </p>
+
+  <p>
+    Due to limitations in the current thumbnail storage implementation,
+    previously uploaded Cloudinary thumbnails may not be automatically
+    identified or deleted when your account is deleted. These copies
+    may therefore remain stored by Cloudinary.
+  </p>
+
+  <h2>Deletion Request Processing and Data Retention</h2>
+
+  <p>
+    For email requests, we will verify account ownership and review
+    the associated data before processing the request.
+  </p>
+
+  <p>
+    Certain information may need to be retained where required by
+    applicable law or legitimate security requirements. Such
+    information will be retained only as necessary.
+  </p>
+
+  <h2>Contact Us</h2>
+
+  <p>
+    <strong>Gond Tech Studio</strong><br>
+    Email:
+    <a href="mailto:rahul.gond@gondtechstudio.com">
+      rahul.gond@gondtechstudio.com
+    </a>
+  </p>
+
+  <footer>
+    © 2026 Gond Tech Studio. All rights reserved.<br>
+    Promptify AI - Account Deletion
+  </footer>
+
+</main>
+
 </body>
 </html>
