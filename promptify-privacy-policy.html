@@ -1,79 +1,243 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111827">
 <title>Privacy Policy - Promptify AI</title>
+
 <style>
-body{font-family:Arial,sans-serif;line-height:1.7;background:#f4f6fb;color:#222;margin:0;padding:20px}
-main{max-width:850px;margin:25px auto;background:white;padding:25px;border-radius:12px}
+*{box-sizing:border-box}
+body{
+  font-family:Arial,sans-serif;
+  line-height:1.7;
+  background:#f4f6fb;
+  color:#222;
+  margin:0;
+  padding:20px
+}
+main{
+  max-width:850px;
+  margin:25px auto;
+  background:white;
+  padding:28px;
+  border-radius:12px;
+  box-shadow:0 5px 25px rgba(0,0,0,.05)
+}
 h1,h2{color:#263b80}
-a{color:#245bd6}
+h2{margin-top:28px}
+a{color:#245bd6;word-break:break-word}
+footer{
+  border-top:1px solid #e5e7eb;
+  margin-top:30px;
+  padding-top:18px;
+  color:#666;
+  font-size:13px;
+  text-align:center
+}
+@media(max-width:600px){
+  main{padding:20px;margin:10px auto}
+}
 </style>
 </head>
+
 <body>
 <main>
+
 <h1>Privacy Policy</h1>
+
 <p><b>App:</b> Promptify AI</p>
 <p><b>Developer:</b> Gond Tech Studio</p>
-<p><b>Effective Date:</b> December 4, 2026</p>
+<p><b>Effective Date:</b> December 15, 2026</p>
 
-<p>This Privacy Policy explains how Promptify AI processes information when you use our application.</p>
+<p>
+This Privacy Policy explains how Promptify AI collects, processes,
+stores and protects information when you use our application.
+</p>
 
 <h2>1. Information We Process</h2>
+
+<p>Depending on the features you use, we may process:</p>
+
 <ul>
 <li>Images selected by users for AI prompt generation.</li>
 <li>Generated text prompts and generation history.</li>
-<li>Account information processed through Firebase Authentication.</li>
-<li>App settings, favorites and related metadata.</li>
+<li>Email address and account information processed through Firebase Authentication.</li>
+<li>App settings, favorites and related generation metadata.</li>
+<li>Compressed image thumbnails when optional Cloud Thumbnail Backup is enabled.</li>
 </ul>
 
 <h2>2. How Information Is Used</h2>
+
 <ul>
-<li>To analyze selected images and generate descriptive prompts.</li>
-<li>To authenticate users.</li>
+<li>To analyze selected images and generate descriptive AI prompts.</li>
+<li>To authenticate users and manage accounts.</li>
 <li>To store and synchronize generation history.</li>
-<li>To provide app features and settings.</li>
+<li>To provide application features, settings and history restoration.</li>
+<li>To maintain application functionality and security.</li>
 </ul>
 
 <h2>3. Third-Party Services</h2>
-<p>The app uses the following services:</p>
+
+<p>Promptify AI uses the following third-party services:</p>
+
 <ul>
-<li>Google Gemini API for image analysis and prompt generation.</li>
-<li>Firebase Authentication for authentication.</li>
-<li>Firebase Firestore for cloud history storage.</li>
-<li>Cloudinary for optional thumbnail backup.</li>
+<li><b>Google Gemini API:</b> Processes selected images and generates text prompts.</li>
+<li><b>Firebase Authentication:</b> Handles account registration and login.</li>
+<li><b>Firebase Firestore:</b> Stores account-related records and cloud generation history.</li>
+<li><b>Cloudinary:</b> Stores optional compressed image thumbnails when Cloud Thumbnail Backup is enabled.</li>
 </ul>
-<p>These services process information under their respective terms and privacy policies.</p>
 
-<h2>4. Cloud Thumbnail Backup</h2>
-<p>Cloud Thumbnail Backup is optional and disabled by default. When enabled, the app uploads a compressed thumbnail with a maximum dimension of 320 pixels to Cloudinary and saves its URL in Firebase.</p>
-<p>Anyone who obtains the public thumbnail URL may be able to view that thumbnail. The original image is not intentionally uploaded to Cloudinary by this thumbnail backup feature.</p>
-<p>Disabling this setting stops future thumbnail uploads. It does not automatically delete previously uploaded thumbnails.</p>
+<p>
+These services may process information according to their respective
+terms, privacy policies and service configurations.
+</p>
 
-<h2>5. Image and History Storage</h2>
-<p>Images may be temporarily cached on your device. Generated prompts and history may be stored in Firebase for synchronization. Local image files may not remain available after uninstalling the app.</p>
+<h2>4. Image Processing and AI Generation</h2>
 
-<h2>6. Data Sharing</h2>
-<p>Information may be processed by the third-party services described in this policy to provide app functionality. Please review their privacy policies for further details.</p>
+<p>
+When you select an image, Promptify AI processes it to generate
+a descriptive text prompt using Google Gemini services.
+</p>
 
-<h2>7. Security</h2>
-<p>We use third-party infrastructure and reasonable measures intended to protect information. However, no online storage or transmission method can be guaranteed completely secure.</p>
+<p>
+The original image is not intentionally uploaded to Cloudinary
+through the optional thumbnail backup feature. Images may be
+temporarily cached on your device for application functionality.
+</p>
 
-<h2>8. Data Retention and Deletion</h2>
-<p>Data may remain in your account or third-party services until deleted. For assistance with account-related data deletion, contact us. Previously uploaded Cloudinary thumbnails may require a separate deletion process.</p>
+<h2>5. Cloud Thumbnail Backup</h2>
 
-<h2>9. Children's Privacy</h2>
-<p>If you believe a child has provided personal information through the app, please contact us so the matter can be reviewed.</p>
+<p>
+Cloud Thumbnail Backup is optional and disabled by default.
+When enabled, the app uploads a compressed thumbnail with a
+maximum dimension of 320 pixels to Cloudinary and saves its
+secure URL in Firebase.
+</p>
 
-<h2>10. Policy Updates</h2>
-<p>This policy may be updated from time to time. Updates will be published on this page.</p>
+<p>
+The original image is not intentionally uploaded to Cloudinary
+by this thumbnail backup feature.
+</p>
 
-<h2>11. Contact Us</h2>
-<p><b>Developer:</b> Gond Tech Studio<br>
-<b>Email:</b> <a href="mailto:rahulgond990@gmail.com">rahulgond990@gmail.com</a></p>
+<p>
+Anyone who obtains a public thumbnail URL may be able to view
+that thumbnail. Users should consider this before enabling
+Cloud Thumbnail Backup.
+</p>
 
-<footer>© 2026 Gond Tech Studio. All rights reserved.</footer>
+<p>
+Disabling Cloud Thumbnail Backup stops future thumbnail uploads.
+It does not automatically delete previously uploaded thumbnails.
+</p>
+
+<h2>6. Image and History Storage</h2>
+
+<p>
+Generated prompts and generation history may be stored locally
+on your device and synchronized with Firebase when applicable.
+</p>
+
+<p>
+Local image thumbnails are stored in the app's device cache.
+These cached files may be removed by the app or Android system.
+Uninstalling the app may also remove locally stored application data.
+</p>
+
+<h2>7. Data Sharing</h2>
+
+<p>
+We do not sell users' personal information.
+Information may be processed by the third-party services listed
+in this policy when necessary to provide application functionality.
+</p>
+
+<p>
+Please review the privacy policies of those service providers
+for details about their data processing practices.
+</p>
+
+<h2>8. Security</h2>
+
+<p>
+We rely on third-party infrastructure and reasonable technical
+measures intended to protect information. Data transmitted
+through supported services is intended to use secure connections.
+However, no online storage or transmission method can be
+guaranteed completely secure.
+</p>
+
+<h2>9. Data Retention and Account Deletion</h2>
+
+<p>
+Users can request account deletion directly through the
+Delete Account option in the app's Settings section.
+Account deletion requires password confirmation.
+</p>
+
+<p>
+After successful deletion, the Firebase Authentication account,
+associated Firestore generation history and account records,
+and app-managed local generation history and cached thumbnails
+on the device performing deletion are removed.
+</p>
+
+<p>
+Original images stored in the user's device gallery are not
+deleted by account deletion.
+</p>
+
+<p>
+Previously uploaded Cloudinary thumbnails may not be
+automatically identified or deleted when an account is deleted.
+Such thumbnails may therefore remain stored by Cloudinary.
+</p>
+
+<p>
+Information may be retained where required by applicable law
+or legitimate security requirements, only for as long as necessary.
+</p>
+
+<p>
+For more information about account deletion, visit:
+<a href="https://sirjadu04-tech.github.io/promptify-account-deletion.html">
+Promptify AI Account Deletion
+</a>.
+</p>
+
+<h2>10. Children's Privacy</h2>
+
+<p>
+Promptify AI is not intended to knowingly collect personal
+information from children in violation of applicable laws.
+If you believe a child has provided personal information
+through the app, please contact us.
+</p>
+
+<h2>11. Policy Updates</h2>
+
+<p>
+This Privacy Policy may be updated from time to time.
+Any updates will be published on this page with a revised
+effective date.
+</p>
+
+<h2>12. Contact Us</h2>
+
+<p>
+<b>Developer:</b> Gond Tech Studio<br>
+<b>Email:</b>
+<a href="mailto:rahul.gond@gondtechstudio.com">
+rahul.gond@gondtechstudio.com
+</a>
+</p>
+
+<footer>
+© 2026 Gond Tech Studio. All rights reserved.<br>
+Promptify AI - Privacy Policy
+</footer>
+
 </main>
 </body>
 </html>
